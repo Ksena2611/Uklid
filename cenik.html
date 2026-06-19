@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ceník | Čistý Domov</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/cenik.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>👻</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__content">
+      <a href="index.html" class="logo">👻 Čistý Domov</a>
+      
+      <nav class="menu" id="desktop-menu">
+        <a href="sluzby.html">Služby</a>
+        <a href="cenik.html">Ceník</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+      <div class="header__right">
+        <a href="tel:+420123456789" class="phone">
+          <i class="fa-solid fa-phone"></i>
+          <span>+420 123 456 789</span>
+        </a>
+        <button type="button" class="btn" id="openChat">Online manažer</button>
+      </div>
+      
+      <button type="button" class="hamburger" id="hamburger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    
+    <nav class="mobile-menu" id="mobile-menu">
+      <a href="sluzby.html">Služby</a>
+      <a href="cenik.html">Ceník</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="cenik-hero">
+      <div class="container">
+        <h1>Ceník úklidu</h1>
+        <p class="cenik-hero__subtitle">
+          Transparentní a férové ceny s ohledem na kvalitu
+        </p>
+      </div>
+    </section>
+
+    <section class="prices-section">
+      <div class="container">
+        <p class="prices-section__intro">
+          Orientační ceny úklidu. Finální cena se může lišit podle stavu prostoru a specifických požadavků.
+        </p>
+
+        <div class="prices__row">
+          <div class="price-item">
+            <h3>1+kk / 1+1</h3>
+            <strong>od 1 000 Kč</strong>
+          </div>
+          <div class="price-item">
+            <h3>2+kk / 2+1</h3>
+            <strong>od 1 500 Kč</strong>
+          </div>
+          <div class="price-item">
+            <h3>3+kk / 3+1</h3>
+            <strong>od 2 000 Kč</strong>
+          </div>
+        </div>
+
+        <div class="prices-section__action">
+          <button type="button" class="btn btn--large" id="openCalc">
+            Vypočítat přesnou cenu online
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal__content">
+        <button type="button" class="close" id="closeCalc" aria-label="Zavřít kalkulačku">&times;</button>
+        <h2 id="modal-title">Kalkulačka úklidu</h2>
+        
+        <div class="form-group">
+          <label for="area">Velikost prostoru (m²)</label>
+          <input type="number" id="area" value="50">
+        </div>
+        
+        <div class="form-group">
+          <label for="cleanType">Typ úklidu</label>
+          <select id="cleanType">
+            <option value="1">Běžný úklid</option>
+            <option value="1.5">Hluboký úklid</option>
+            <option value="2">Generální úklid</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="term">Termín</label>
+          <select id="term">
+            <option value="1">Standardní</option>
+            <option value="1.2">Expres (+20%)</option>
+          </select>
+        </div>
+        
+        <div class="form-group form-group--checkbox">
+          <input type="checkbox" id="windows">
+          <label for="windows">Mytí oken (+300 Kč)</label>
+        </div>
+        
+        <div class="form-group form-group--checkbox">
+          <input type="checkbox" id="kitchen">
+          <label for="kitchen">Úklid kuchyně (+400 Kč)</label>
+        </div>
+        
+        <button type="button" class="btn calc-submit-btn" id="calcBtn">Spočítat cenu</button>
+        <div id="result" class="calc-result"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <div class="footer-left">
+        <a href="index.html" class="logo">👻 Čistý Domov</a>
+        <p>Praha 1<br>Dlouha 40</p>
+      </div>
+      <div class="footer-right">
+        <nav aria-label="Navigace v patičce">
+          <ul>
+            <li><a href="sluzby.html">Služby</a></li>
+            <li><a href="cenik.html">Ceník</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </nav>
+        <p>Copyright &copy; 2026 Čistý Domov</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

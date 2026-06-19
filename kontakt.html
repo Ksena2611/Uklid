@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt | Čistý Domov</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/kontakt.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>👻</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__content">
+      <a href="index.html" class="logo">👻 Čistý Domov</a>
+      
+      <nav class="menu" id="desktop-menu">
+        <a href="sluzby.html">Služby</a>
+        <a href="cenik.html">Ceník</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+      <div class="header__right">
+        <a href="tel:+420123456789" class="phone">
+          <i class="fa-solid fa-phone"></i>
+          <span>+420 123 456 789</span>
+        </a>
+        <button type="button" class="btn" id="openChat">Online manažer</button>
+      </div>
+      
+      <button type="button" class="hamburger" id="hamburger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    
+    <nav class="mobile-menu" id="mobile-menu">
+      <a href="sluzby.html">Služby</a>
+      <a href="cenik.html">Ceník</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="kontakt-hero">
+      <div class="container">
+        <h1>Kontaktujte nás</h1>
+        <p class="kontakt-hero__subtitle">
+          Jsme tu pro vás a rádi vám pomůžeme
+        </p>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-info">
+          
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Adresa</strong>
+              Čistý Domov s.r.o.<br>
+              Dlouhá 40<br>
+              110 00 Praha 1
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong>Telefon</strong>
+              <a href="tel:+420123456789">+420 123 456 789</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:info@cisty-domov.cz">info@cisty-domov.cz</a>
+            </div>
+          </div>
+          
+        </div>
+
+        <p class="contact-section__footer-text">
+          Rádi vám odpovíme co nejdříve. Ozvěte se nám!
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <div class="footer-left">
+        <a href="index.html" class="logo">👻 Čistý Domov</a>
+        <p>Praha 1<br>Dlouha 40</p>
+      </div>
+      <div class="footer-right">
+        <nav aria-label="Navigace v patičce">
+          <ul>
+            <li><a href="sluzby.html">Služby</a></li>
+            <li><a href="cenik.html">Ceník</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </nav>
+        <p>Copyright &copy; 2026 Čistý Domov</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

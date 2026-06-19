@@ -1,0 +1,400 @@
+/* ====================== RESET A ZÁKLADNÍ STYLY ====================== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #2ecc71;
+  --primary-dark: #27ae60;
+  --text: #222;
+  --light: #f8f9fa;
+  --gray: #555;
+}
+
+body {
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  font-size: 1.05rem;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.btn {
+  padding: 14px 32px;
+  border: none;
+  border-radius: 50px;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-3px);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ====================== HLAVIČKA (HEADER) ====================== */
+.header {
+  background: linear-gradient(90deg, #fff, #f8f9f8);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: clamp(1.6rem, 5vw, 2.3rem);
+  font-weight: 800;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.menu {
+  display: none;
+  gap: 2rem;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  position: relative;
+}
+
+.menu a:hover {
+  color: var(--primary);
+}
+
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.phone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hamburger {
+  background: none;
+  border: none;
+  font-size: 1.9rem;
+  color: var(--primary);
+  cursor: pointer;
+  padding: 8px;
+  z-index: 1001;
+}
+
+/* ====================== MOBILNÍ MENU ====================== */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 280px;
+  height: 100vh;
+  background: white;
+  box-shadow: -4px 0 15px rgba(0,0,0,0.15);
+  transition: right 0.4s ease;
+  z-index: 999;
+  padding: 90px 30px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mobile-menu.active {
+  right: 0;
+}
+
+.mobile-menu a {
+  font-size: 1.25rem;
+  color: var(--text);
+  text-decoration: none;
+  padding: 16px 0;
+  border-bottom: 1px solid #eee;
+  transition: all 0.2s ease;
+}
+
+.mobile-menu a:hover {
+  color: var(--primary);
+  padding-left: 10px;
+}
+
+/* Animace hamburger menu tlačítek */
+.hamburger.active i {
+  transform: rotate(90deg);
+}
+
+/* ====================== PATIČKA (FOOTER) ====================== */
+.footer {
+  background: #1e2a24;
+  color: #ddd;
+  padding: 45px 0 30px;
+}
+
+.footer__content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.footer-left {
+  text-align: left;
+  margin-left: -12px;
+}
+
+.footer-left .logo {
+  color: #2ecc71;
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.footer-left p {
+  font-size: 1.05rem;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+.footer-right ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-bottom: 18px;
+}
+
+.footer-right a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 1.05rem;
+  transition: all 0.3s ease;
+}
+
+.footer-right a:hover {
+  color: #2ecc71;
+  padding-left: 4px;
+}
+
+.footer-right p {
+  font-size: 0.95rem;
+  opacity: 0.75;
+}
+
+/* ====================== ONLINE CHAT A MODÁLNÍ OKNA ====================== */
+.chat {
+  display: none;
+  position: fixed;
+  right: 15px;
+  bottom: 15px;
+  width: 310px;
+  height: 420px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  border-radius: 12px;
+  flex-direction: column;
+  z-index: 1100;
+  overflow: hidden;
+}
+
+.chat.active { display: flex; }
+
+.chat__header {
+  background: var(--primary);
+  color: white;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.chat__close {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.chat__messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background: #f9f9f9;
+}
+
+.chat__options {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: white;
+}
+
+.chat__options button {
+  padding: 10px;
+  border: 1px solid var(--primary);
+  background: white;
+  color: var(--primary);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* MODÁLNÍ OKNA (Duplicitní selektory byly odstraněny) */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal.active { display: flex; }
+
+.modal__content {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  width: 90%;
+  max-width: 460px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.close-modal,
+.close {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 32px;
+  cursor: pointer;
+  color: #666;
+  background: none;
+  border: none;
+}
+
+.close-modal:hover,
+.close:hover {
+  color: #000;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* Styly pro vlastní řádky s checkboxy */
+.form-group--checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-group--checkbox input {
+  width: auto;
+  cursor: pointer;
+}
+
+.form-group--checkbox label {
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   RESPONSIVNÍ DESIGN & ADAPTIVITA
+   ========================================================================== */
+   
+@media (min-width: 768px) {
+  .menu {
+    display: flex;
+    gap: 2.5rem;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: none;
+  }
+
+  .footer__content {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+@media (min-width: 1100px) {
+  .container {
+    width: 85%;
+  }
+}

@@ -1,0 +1,115 @@
+/* ====================== STRÁNKA CENÍKU (CENÍK PAGE) ====================== */
+
+/* Hero sekce na stránce ceníku */
+.cenik-hero {
+  background: linear-gradient(135deg, #1e3a2f 0%, #27ae60 100%);
+  color: white;
+  text-align: center;
+  padding: 120px 20px 90px;
+}
+
+.cenik-hero h1 {
+  font-size: clamp(2.8rem, 8vw, 4.2rem);
+  margin-bottom: 1rem;
+  font-weight: 800;
+}
+
+.cenik-hero__subtitle {
+  font-size: 1.35rem;
+  max-width: 700px;
+  margin: 0 auto;
+  opacity: 0.95;
+}
+
+/* Hlavní sekce s ceníkem (přesunuto z inline stylů) */
+.prices-section {
+  padding: 80px 20px 120px;
+}
+
+.prices-section__intro {
+  font-size: 1.25rem;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+.prices-section__action {
+  text-align: center;
+  margin-top: 60px;
+}
+
+/* Vylepšené tlačítko pro výpočet ceny */
+.btn--large {
+  margin-top: 40px;
+  font-size: 1.15rem;
+  padding: 16px 42px;
+}
+
+/* Karta ceny */
+.prices__row {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  margin: 40px 0;
+}
+
+.price-item {
+  background: white;
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.price-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(46, 204, 113, 0.15);
+}
+
+.price-item h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: #1e3a2f;
+}
+
+.price-item strong {
+  font-size: 1.8rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* Prvky kalkulačky v modálním okně (přesunuto z inline stylů) */
+.calc-submit-btn {
+  margin-top: 20px;
+}
+
+.calc-result {
+  margin-top: 20px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   RESPONSIVNÍ DESIGN & ADAPTIVITA
+   ========================================================================== */
+   
+@media (min-width: 768px) {
+  .prices__row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .price-item {
+    min-width: 300px;
+    flex: 1;
+  }
+}
+
+@media (min-width: 1100px) {
+  .prices__row {
+    gap: 2.5rem;
+  }
+}

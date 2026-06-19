@@ -1,0 +1,266 @@
+/* ====================== POUZE PRO ÚVODNÍ STRÁNKU (HOME PAGE) ====================== */
+
+/* UVODNÍ BANNER */
+.banner {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  background: url("../obrazky/Banner.jpg") center 20% / cover no-repeat;
+  position: relative;
+}
+
+.banner__inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  text-align: left;
+  padding-left: 20px;
+}
+
+.banner__title {
+  font-size: clamp(2rem, 8vw, 3.5rem);
+  color: white;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.8);
+  margin-bottom: 1rem;
+  line-height: 1.1;
+}
+
+.banner__description {
+  font-size: clamp(1.1rem, 4vw, 1.35rem);
+  color: white;
+  text-shadow: 0 2px 15px rgba(0,0,0,0.8);
+  margin-bottom: 2rem;
+  max-width: 580px;
+}
+
+/* HERO SEKCE (Opravená struktura podnadpisu) */
+.hero {
+  position: relative;
+  padding: 80px 0 30px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero__bg {
+  position: absolute;
+  font-size: clamp(3.2rem, 11vw, 6.5rem);
+  font-weight: 700;
+  opacity: 0.09;
+  top: 58%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  user-select: none;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.hero__title {
+  font-size: clamp(1.9rem, 5.5vw, 2.6rem);
+  margin-bottom: 10px;
+}
+
+.hero__subtitle {
+  font-size: clamp(1.55rem, 4.5vw, 2.1rem);
+  font-weight: 700;
+  text-align: center;
+  margin: 35px auto 45px;
+  max-width: 850px;
+  color: #1e3a2f;
+  letter-spacing: -0.02em;
+  position: relative;
+}
+
+.hero__subtitle::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: #2ecc71;
+  border-radius: 3px;
+}
+
+/* SLUŽBY */
+.services {
+  padding: 3rem 0 4rem;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.service__item {
+  text-align: center;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.service__image {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+/* CENY */
+.prices {
+  background: #f7f7f7;
+  padding: 3.5rem 0;
+  text-align: center;
+}
+
+.prices h2 {
+  margin-bottom: 2rem;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+}
+
+.prices__row {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.price-item {
+  background: white;
+  padding: 1.4rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+
+/* GARANCE */
+.guarantee {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: #f8f9fa;
+}
+
+.guarantee__bg {
+  position: absolute;
+  font-size: clamp(4rem, 13vw, 8rem);
+  font-weight: 700;
+  opacity: 0.1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  color: #222;
+}
+
+.guarantee__title {
+  position: relative;
+  z-index: 2;
+  font-size: clamp(1.9rem, 5.5vw, 2.8rem);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* SEKCE UKÁZEK PRÁCE (Optimalizace animace pomocí visibility) */
+.book-section {
+  padding: 3rem 0;
+  background: #fff;
+}
+
+.book {
+  width: 100%;
+  max-width: 340px;
+  height: 220px;
+  margin: 0 auto;
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.5), inset 0 0 30px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.page {
+  width: 50%;
+  height: 100%;
+  position: absolute;
+  overflow: hidden;
+}
+
+.left { left: 0; }
+.right { right: 0; }
+
+.spine {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 12px;
+  height: 100%;
+  transform: translateX(-50%);
+  background: linear-gradient(to right, rgba(0,0,0,0.25), #fff, rgba(0,0,0,0.25));
+  z-index: 10;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  visibility: hidden;
+  animation: fade 16s infinite;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.l1, .r1 { animation-delay: 0s; }
+.l2, .r2 { animation-delay: 4s; }
+.l3, .r3 { animation-delay: 8s; }
+.l4, .r4 { animation-delay: 12s; }
+
+@keyframes fade {
+  0%   { opacity: 0; visibility: hidden; transform: scale(1.08); }
+  4%   { visibility: visible; }
+  12%  { opacity: 1; transform: scale(1); }
+  35%  { opacity: 1; }
+  45%  { opacity: 0; transform: scale(0.95); }
+  49%  { visibility: hidden; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+/* ==========================================================================
+   RESPONSIVNÍ DESIGN & ADAPTIVITA
+   ========================================================================== */
+   
+@media (min-width: 768px) {
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .book {
+    max-width: 620px;
+    height: 380px;
+  }
+}
+
+@media (min-width: 1100px) {
+  .banner__inner {
+    max-width: 650px;
+  }
+  .services__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .book {
+    max-width: 920px;
+    height: 520px;
+  }
+  .hero {
+    padding: 5rem 0 3rem;
+  }
+}

@@ -1,0 +1,87 @@
+/* ====================== STRÁNKA SLUŽEB (SLUZBY PAGE) ====================== */
+
+/* Hero sekce na stránce služeb */
+.services-hero {
+  background: linear-gradient(135deg, #1e3a2f 0%, #27ae60 100%);
+  color: white;
+  text-align: center;
+  padding: 120px 20px 90px;
+}
+
+.services-hero h1 {
+  font-size: clamp(2.8rem, 8vw, 4.2rem);
+  margin-bottom: 1rem;
+  font-weight: 800;
+}
+
+.services-hero__subtitle {
+  font-size: 1.35rem;
+  max-width: 720px;
+  margin: 0 auto;
+  opacity: 0.95;
+  line-height: 1.5;
+}
+
+/* Hlavní kontejner sekce služeb (přesunuto z inline stylů) */
+.services-section {
+  padding: 80px 20px 120px;
+}
+
+/* Mřížka karet služeb */
+.services__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.2rem;
+  margin-top: 40px;
+}
+
+/* Jednotlivá karta služby */
+.service__item {
+  background: white;
+  padding: 2.8rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.4s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.service__item:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 25px 50px rgba(46, 204, 113, 0.18);
+  border-color: var(--primary);
+}
+
+.service__item i {
+  font-size: 3.5rem;
+  color: var(--primary);
+  margin-bottom: 1.4rem;
+  display: block;
+}
+
+.service__item h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #1e3a2f;
+}
+
+.service__item p {
+  color: #555;
+  line-height: 1.65;
+}
+
+/* ==========================================================================
+   RESPONSIVNÍ DESIGN & ADAPTIVITA
+   ========================================================================== */
+   
+@media (min-width: 768px) {
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .services__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
