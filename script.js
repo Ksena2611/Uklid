@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const orderForm = $('orderForm');
     const sendBtn = orderForm ? orderForm.querySelector('.submit-btn') : null;
 
-    // --- INICIALIZACE EMAILJS (Z PORTFOLIA) ---
+    // ---  EMAILJS  ---
     const publicKey = "J2_HL9nulOyt7bZvy";
     if (typeof emailjs !== 'undefined') {
         emailjs.init({ publicKey });
@@ -187,7 +187,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // ====================== ODESLÁNÍ FORMULÁŘE PŘES EMAILJS (JAKO V PORTFOLIU) ======================
+    // ====================== ODESLÁNÍ FORMULÁŘE PŘES EMAILJS  ======================
     if (orderForm && orderModal) {
         orderForm.addEventListener('submit', function(e) {
             e.preventDefault();
@@ -206,7 +206,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
 
-            // Změna stavu tlačítka z vašeho portfolia
+            // Změna stavu tlačítka 
             const originalText = sendBtn ? sendBtn.innerHTML : 'Odeslat objednávku';
             if (sendBtn) {
                 sendBtn.innerHTML = 'Odesílám...';
