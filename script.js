@@ -1,9 +1,9 @@
 document.addEventListener('DOMContentLoaded', () => {
     
-    // Pomocná funkce pro výběr elementu podle ID
+    // funkce pro výběr elementu podle ID
     const $ = (id) => document.getElementById(id);
 
-    // ====================== ELEMENTY ROZHRANÍ ======================
+    // ====================== ELEMENTY ROZHRANÍ ====================
     const hamburger = $('hamburger');
     const mobileMenu = $('mobile-menu');
     const hamburgerIcon = hamburger ? hamburger.querySelector('i') : null;
@@ -24,13 +24,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const orderForm = $('orderForm');
     const sendBtn = orderForm ? orderForm.querySelector('.submit-btn') : null;
 
-    // ---  EMAILJS  ---
+    // ---  EMAILJS ---
     const publicKey = "J2_HL9nulOyt7bZvy";
     if (typeof emailjs !== 'undefined') {
         emailjs.init({ publicKey });
     }
 
-    // ====================== MOBILNÍ HAMBURGER MENU ======================
+    // ====================== MOBILNÍ HAMBURGER MENU ====================
     if (hamburger && mobileMenu) {
         hamburger.addEventListener('click', () => {
             const isOpen = mobileMenu.classList.toggle('active');
@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // ====================== INTERAKTIVNÍ ONLINE CHAT ======================
+    // ====================== INTERAKTIVNÍ ONLINE CHAT ====================
     let chatStep = 0;
     const messages = $('messages');
     const optionsDiv = $('options');
